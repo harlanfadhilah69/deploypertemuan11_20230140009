@@ -19,5 +19,5 @@ public class Profile {
     private String alamat;
     @OneToOne
     @JoinColumn(name = "user_id", referencedColumnName = "id")
-    private User user
+    private User user;
 }
